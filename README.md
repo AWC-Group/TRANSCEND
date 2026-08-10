@@ -222,10 +222,6 @@ automatically as `NDVI_mean`, `NDVI_min`, `NDVI_max`, `NDVI_stdDev`, … Add per
 with another `.combine(ee.Reducer.percentile([5, 95]), sharedInputs=True)`; amplitude and
 coefficient of variation are one line of arithmetic each (Notebook 2 §3).
 
-> The published TDP results (D4.6 §4.1.4) use a specific 24-variable set with different
-> names — `maxNdvi`, `baseNdvi`, `peakMonth`, `slope` and so on — which is what
-> `landcover_pipeline/constants.py` expects. Those are pilot choices layered on the
-> generic §3.1 framework used here. Notebook 2 §6 notes what to add to reproduce them.
 
 **Sensor.** Landsat 9 Collection 2 Level-2 (`LANDSAT/LC09/C02/T1_L2`), 30 m. Cloud
 masking and scale factors use the official USGS/Google `maskL8sr` function, adapted to
