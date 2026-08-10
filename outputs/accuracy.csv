@@ -1,0 +1,4 @@
+name,n_i,users,users_CI,producers,producers_CI
+agriculture,78,0.782,0.092,0.865,0.063
+water,24,1.0,0.0,0.884,0.115
+vegetation,23,0.609,0.204,0.515,0.146

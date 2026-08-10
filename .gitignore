@@ -14,10 +14,6 @@ Thumbs.db
 .idea/
 .vscode/
 
-# Generated run products (keep the folder)
-outputs/*
-!outputs/.gitkeep
-
 # Local secrets / credentials
 .env
 *.json.key
