@@ -18,3 +18,4 @@ nbformat>=5.10          # required by plotly for notebook rendering
 ipywidgets>=8.1         # interactive geemap widgets / Notebook 4 labelling UI
 ipyleaflet>=0.19
 joblib>=1.4
+tqdm>=4.66             # ESPA download progress (Notebook 5)

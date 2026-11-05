@@ -1,0 +1,13 @@
+method,class,name,efficiency,P_eff_mm,agricultural
+fixed,1,agriculture,0.75,786.8173069802788,True
+fixed,2,water,0.75,786.8173069802788,False
+fixed,3,vegetation,0.75,786.8173069802788,False
+usda_scs,1,agriculture,0.7509040938897937,787.7657826064452,True
+usda_scs,2,water,0.7509040938897937,787.7657826064452,False
+usda_scs,3,vegetation,0.7509040938897937,787.7657826064452,False
+curve_number,1,agriculture,0.9255919816724889,971.029053842783,True
+curve_number,2,water,0.0,0.0,False
+curve_number,3,vegetation,0.9902798371043147,1038.8924194497147,False
+custom,1,agriculture,0.7,734.3628198482602,True
+custom,2,water,0.75,786.8173069802788,False
+custom,3,vegetation,0.75,786.8173069802788,False

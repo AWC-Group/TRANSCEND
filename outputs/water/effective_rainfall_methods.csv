@@ -1,0 +1,13 @@
+window,class,fixed,usda_scs,curve_number,custom
+Q1_Oct_Dec,agriculture,0.75,0.658,0.887,0.7
+Q1_Oct_Dec,water,0.75,0.658,0.0,0.75
+Q1_Oct_Dec,vegetation,0.75,0.658,0.981,0.75
+Q2_Jan_Mar,agriculture,0.75,0.839,0.984,0.7
+Q2_Jan_Mar,water,0.75,0.839,0.0,0.75
+Q2_Jan_Mar,vegetation,0.75,0.839,1.0,0.75
+Q3_Apr_Jun,agriculture,0.75,0.832,0.932,0.7
+Q3_Apr_Jun,water,0.75,0.832,0.0,0.75
+Q3_Apr_Jun,vegetation,0.75,0.832,0.999,0.75
+Q4_Jul_Sep,agriculture,0.75,0.991,1.0,0.7
+Q4_Jul_Sep,water,0.75,0.991,0.0,0.75
+Q4_Jul_Sep,vegetation,0.75,0.991,1.0,0.75

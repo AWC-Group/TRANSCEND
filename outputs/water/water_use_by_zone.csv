@@ -1,0 +1,2 @@
+zone,name,pixels,area_ha,eta_mm,eta_Mm3,eta_px,peff_mm,peff_Mm3,peff_px,green_mm,green_Mm3,green_px,blue_mm,blue_Mm3,blue_px,blue_fraction
+1,ROI (all agriculture),18512,1666.08,943.46356,15.718859,18512,971.02893,16.17812,18512,880.5189,14.670149,18512,62.94463,1.0487078,18512,0.06671654
